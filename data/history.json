@@ -405,5 +405,16 @@
     "source": "Phys.org Biology",
     "kind": "ニュース",
     "url": "https://phys.org/news/2026-11-fish-montana-blue-sucker-years.html"
+  },
+  {
+    "date": "2026-11-22",
+    "title_orig": "Neural competition predicts speech production advantages in congenital amusia",
+    "title_ja": "先天性失音楽症における神経競合がもたらす音声生成の優位性",
+    "summary_ja": "従来の精神・神経疾患研究は機能の欠陥に着目することが多く、疾患に伴う認知的な利点が事前に予測されることはほぼありませんでした。本研究（未査読のプレプリント）は、右前頭側頭回路に障害を抱える「先天性失音楽症」をモデルとし、神経競合に基づく利点の事前予測を検証しました。研究チームは、半球間競合の変化により左半球の相同部位が抑制から解放され、音声生成に優位性が生じると予測しました。マルチモーダル神経画像法と行動実験を用いた2つの独立した調査により、この予測が確認されました。",
+    "why_ja": "脳の機能障害を単なる欠損としてではなく、神経競合の再編によって生じる新たな強みとして事前予測・実証したアプローチが極めて斬新です。",
+    "field": "脳神経科学",
+    "source": "bioRxiv Neuroscience",
+    "kind": "プレプリント",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767958v1?rss=1"
   }
 ]
