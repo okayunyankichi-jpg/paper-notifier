@@ -416,5 +416,16 @@
     "source": "bioRxiv Neuroscience",
     "kind": "プレプリント",
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767958v1?rss=1"
+  },
+  {
+    "date": "2026-11-27",
+    "title_orig": "A shared meaning component across languages in the human brain",
+    "title_ja": "ヒトの脳内に存在する言語を超えた共通の意味基盤",
+    "summary_ja": "研究チームは、21言語の母語話者から取得したfMRI（機能的磁気共鳴画像法）データと多言語言語モデルを組み合わせて脳活動を解析しました。特定の言語で訓練した脳活動予測モデルが、学習に用いていない未知の言語に対する脳の反応をも正確に予測できることが示されました。この結果は、母語の違いに関わらず、ヒトの脳内に共通した「意味の構成要素」が存在していることを示唆しています。",
+    "why_ja": "母語が異なっても脳内には共通の意味表現が存在することを多言語AIモデルと神経科学の融合によって実証し、言語理解の普遍性に迫ったインパクトの大きい成果です。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02523-6"
   }
 ]
