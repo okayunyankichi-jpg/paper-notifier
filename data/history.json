@@ -449,5 +449,16 @@
     "source": "Phys.org Biology",
     "kind": "ニュース",
     "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html"
+  },
+  {
+    "date": "2026-11-30",
+    "title_orig": "Do EEG models fit users or actions? Zero-calibration BCI and limits of cross-user transfer",
+    "title_ja": "EEG基底モデルは動作ではなく個人を学習している？ゼロ較正BCIの限界と可能性",
+    "summary_ja": "本研究はプレプリント（未査読）であり、脳コンピュータインターフェース（BCI）において新規ユーザーの追加データなしで動作を推定する「ゼロ較正」の課題を検証しています。手足などの大きな動作から個別の指の動きまで4種類の運動想起タスクで評価したところ、既存のEEG基底モデル（LaBraM、CBraMod、REVEなど）は動作よりもユーザー個人に適合する傾向があり、セッション内で88〜99%という高精度で個人を識別してしまうことが判明しました。この個人特定の特徴はファインチューニング後も残りやすいことが示されましたが、研究チームは得られた知見を活用して指の動作におけるゼロ較正デコーダを構築しました。",
+    "why_ja": "汎用AIモデルが動作パターンではなく被験者の個体差ばかりを捉えてしまうというBCIの実用化における根本的な課題を浮き彫りにし、克服への道筋を示している点が非常に重要です。",
+    "field": "脳神経科学",
+    "source": "bioRxiv Neuroscience",
+    "kind": "プレプリント",
+    "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.765080v1?rss=1"
   }
 ]
