@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>危険回避後の「緩やかな呼吸を伴う静止状態」がストレスからの回復を促進する</title><link>https://www.nature.com/articles/s41593-026-02513-8</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02513-8</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+<description>マウスは危険から逃れた後、呼吸が遅くなる静止状態に入り、蓄積したストレスを能動的に緩和して回復を促進することが明らかになりました。急速に獲得される危険回避行動とは異なり、この回復状態は安全な場所を見いだした後に徐々に発達します。さらに、この過程は海馬における嫌悪体験の神経活動の再活性化によって支えられていることが示されました。 / 危険からの回避だけでなく、その後の「安全な場所での能動的なストレス回復」を支える呼吸パターンと海馬の記憶再活性化メカニズムを結びつけた点が非常に興味深い研究です。</description></item>
 <item><title>EEG基底モデルは動作ではなく個人を学習している？ゼロ較正BCIの限界と可能性</title><link>https://www.biorxiv.org/content/10.64898/2026.11.27.765080v1?rss=1</link>
 <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.11.27.765080v1?rss=1</guid>
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>

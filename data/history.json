@@ -460,5 +460,16 @@
     "source": "bioRxiv Neuroscience",
     "kind": "プレプリント",
     "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.765080v1?rss=1"
+  },
+  {
+    "date": "2026-12-04",
+    "title_orig": "A slow-breathing state of immobility facilitates recovery from stress",
+    "title_ja": "危険回避後の「緩やかな呼吸を伴う静止状態」がストレスからの回復を促進する",
+    "summary_ja": "マウスは危険から逃れた後、呼吸が遅くなる静止状態に入り、蓄積したストレスを能動的に緩和して回復を促進することが明らかになりました。急速に獲得される危険回避行動とは異なり、この回復状態は安全な場所を見いだした後に徐々に発達します。さらに、この過程は海馬における嫌悪体験の神経活動の再活性化によって支えられていることが示されました。",
+    "why_ja": "危険からの回避だけでなく、その後の「安全な場所での能動的なストレス回復」を支える呼吸パターンと海馬の記憶再活性化メカニズムを結びつけた点が非常に興味深い研究です。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02513-8"
   }
 ]
