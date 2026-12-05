@@ -471,5 +471,16 @@
     "source": "Nature Neuroscience",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s41593-026-02513-8"
+  },
+  {
+    "date": "2026-12-05",
+    "title_orig": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+    "title_ja": "マルチモーダル大規模言語モデルは抽象的な感情における人間らしい幾何学的構造へと収束する",
+    "summary_ja": "マルチモーダルAIモデルが抽象的な感情概念の内部表現を獲得できることを示した研究です。これらのモデルは感情のカテゴリーと次元の双方を捉えており、その表現構造は人間の脳活動パターンと密接に一致していることが明らかになりました。AIが視覚や言語を通じて人間の主観的・抽象的な感情をどのように幾何学的にモデル化しているかを実証しています。",
+    "why_ja": "AIの表現空間が人間の脳の神経活動パターンと自然に類似していく現象を示しており、人工知能と人間の認知プロセスの共通性を理解する上で極めて興味深い発見です。",
+    "field": "AI",
+    "source": "Nature Machine Intelligence",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s42256-026-01338-1"
   }
 ]

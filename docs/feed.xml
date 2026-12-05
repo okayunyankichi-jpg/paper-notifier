@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>マルチモーダル大規模言語モデルは抽象的な感情における人間らしい幾何学的構造へと収束する</title><link>https://www.nature.com/articles/s42256-026-01338-1</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01338-1</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
+<description>マルチモーダルAIモデルが抽象的な感情概念の内部表現を獲得できることを示した研究です。これらのモデルは感情のカテゴリーと次元の双方を捉えており、その表現構造は人間の脳活動パターンと密接に一致していることが明らかになりました。AIが視覚や言語を通じて人間の主観的・抽象的な感情をどのように幾何学的にモデル化しているかを実証しています。 / AIの表現空間が人間の脳の神経活動パターンと自然に類似していく現象を示しており、人工知能と人間の認知プロセスの共通性を理解する上で極めて興味深い発見です。</description></item>
 <item><title>危険回避後の「緩やかな呼吸を伴う静止状態」がストレスからの回復を促進する</title><link>https://www.nature.com/articles/s41593-026-02513-8</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02513-8</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
