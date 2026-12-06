@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>複数の大規模言語モデルが閉ループで対話すると「意味の崩壊」が起きる</title><link>https://www.nature.com/articles/s42256-026-01345-2</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01345-2</guid>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0900</pubDate>
+<description>複数の大規模言語モデル（LLM）同士を閉ループ内で継続的に対話させると、使用される語彙自体は増加する一方で、表現される意味の多様性が狭まっていく「意味論的崩壊（semantic collapse）」が生じることが示されました。研究チームはデコーディングの工夫から強化学習まで13種類の介入策を検証しましたが、この崩壊現象を確実に解消できる手法は見出せませんでした。自律型マルチエージェントシステムの挙動や合成データの長期的な利用に関する重要な示唆を与えています。 / AI同士に対話を任せると語彙は増えても意味が画一化していくという逆説的な現象を実証し、今後のAIエージェント連携や学習データのあり方に警鐘を鳴らす点で非常に興味深いです。</description></item>
 <item><title>マルチモーダル大規模言語モデルは抽象的な感情における人間らしい幾何学的構造へと収束する</title><link>https://www.nature.com/articles/s42256-026-01338-1</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01338-1</guid>
 <pubDate>Sat, 05 Dec 2026 00:00:00 +0900</pubDate>
