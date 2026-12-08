@@ -493,5 +493,16 @@
     "source": "Nature Machine Intelligence",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s42256-026-01345-2"
+  },
+  {
+    "date": "2026-12-08",
+    "title_orig": "Molecular signature and functional properties of human pluripotent stem cell-derived brain pericytes",
+    "title_ja": "ヒト多能性幹細胞由来の脳ペリサイトが持つ分子的特徴と機能：血液脳関門修復および病因タンパク質の除去",
+    "summary_ja": "研究チームは、ヒトiPS細胞から作製した脳ペリサイト（血管周皮細胞）が生体内の初代脳ペリサイトと極めて近い分子的特徴を持つことを示しました。ペリサイト欠損マウスにこの細胞を移植したところ、脳の毛細血管に生着して血液脳関門の漏出を修復することが確認されました。さらに、移植された細胞は神経細胞を保護するだけでなく、アルツハイマー病に関わるアミロイドβやタウタンパク質を除去する作用も発揮しました。",
+    "why_ja": "血液脳関門の破綻や病原タンパク質の蓄積を伴うアルツハイマー病などの神経変性疾患に対し、iPS細胞由来ペリサイトを用いた新たな細胞療法の実現可能性を示した点で極めて重要です。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02518-3"
   }
 ]
