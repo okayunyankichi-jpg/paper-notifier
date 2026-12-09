@@ -504,5 +504,16 @@
     "source": "Nature Neuroscience",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s41593-026-02518-3"
+  },
+  {
+    "date": "2026-12-09",
+    "title_orig": "Enhancing non-local interaction modelling for ab initio biomolecular calculations and simulations with ViSNet-PIMA",
+    "title_ja": "ViSNet-PIMA：長距離相互作用のモデル化により第一原理生体分子シミュレーションを高精度化",
+    "summary_ja": "研究チームは、原子間の長距離相互作用を学習することで生体分子シミュレーションを向上させるAIモデル「ViSNet-PIMA」を発表しました。本モデルは、従来の手法よりも分子のエネルギーと力を正確に予測することを可能にします。高度なシミュレーションフレームワークに統合した検証では、多様なタンパク質構造においてエネルギーおよび力の予測誤差が50%以上削減されました。これにより、生化学研究において高精度な量子レベルのシミュレーションを日常的に利用する道が大きく開かれます。",
+    "why_ja": "生体分子の精密な解析に不可欠な量子レベル計算の予測誤差をAIによって半減させ、創薬や生化学研究のシミュレーション基盤を大きく前進させるインパクトを持つためです。",
+    "field": "AI",
+    "source": "Nature Machine Intelligence",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s42256-026-01367-w"
   }
 ]
