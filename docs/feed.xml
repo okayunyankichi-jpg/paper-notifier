@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>一晩の神経回路再編成が若年マウスにおける養育行動の開始を可能にする</title><link>https://www.nature.com/articles/s41593-026-02522-7</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02522-7</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+<description>幼いマウスがほぼ一晩で仔の世話を行うようになる発達プロセスが明らかになりました。研究チームは、事前の育児経験がない雌雄のマウスにおいて、生後15日目に仔のケア行動が突如として出現することを示しました。この劇的な行動変化は、脳内のミクログリアが養育回路を再編成することによって可能になっています。 / 経験のない未成熟な個体が急速に養育行動を獲得する背景に、ミクログリアによる神経回路のリモデリングが存在することを解明した点が極めて興味深い知見です。</description></item>
 <item><title>ViSNet-PIMA：長距離相互作用のモデル化により第一原理生体分子シミュレーションを高精度化</title><link>https://www.nature.com/articles/s42256-026-01367-w</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01367-w</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
