@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>生物学的基盤モデルにおける新たなスケーリング則の発見</title><link>https://www.nature.com/articles/s42256-026-01351-4</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01351-4</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
+<description>AIモデルの性能は、モデル規模や学習データ量、計算資源の増加に応じて向上することが神経スケーリング則として知られています。科学分野におけるデータ品質の重要性はかねてより認識されていましたが、本研究では学習データに含まれるノイズの量とモデル性能の関係性を示す「ノイズスケーリング則」の存在が実証されました。生物学的基盤モデルの性能向上において、ノイズの影響を体系的に理解するための新たな知見となります。 / 単にデータや計算資源を増やすだけでなく、生物学データ特有のノイズがAIの学習性能にどう作用するかを法則化した点で、今後のバイオAI開発に大きな影響を与える知見です。</description></item>
 <item><title>一晩の神経回路再編成が若年マウスにおける養育行動の開始を可能にする</title><link>https://www.nature.com/articles/s41593-026-02522-7</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02522-7</guid>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
