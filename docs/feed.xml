@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>自然環境における海馬の認知地図の特性</title><link>https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1?rss=1</link>
+<guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1?rss=1</guid>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+<description>従来の海馬による空間符号化の研究は主に実験室環境で行われてきましたが、本プレプリント（未査読）研究では、室内と自然環境の屋外に設置した同寸法の囲いの中で、採餌行動を行うラットから大規模なワイヤレス海馬記録を実施しました。その結果、屋外環境では場所細胞がより多数かつ小さな受容野を形成することが判明しました。さらに、集団活動によって近接する位置がよりシャープに区別されることが示されています。 / 人工的な実験室で培われた脳の「認知地図」の理解を、豊かな感覚情報が存在する自然環境下へと拡張し、空間表現の解像度が環境によってどう変わるかを直接明らかにした興味深い研究です。</description></item>
 <item><title>生物学的基盤モデルにおける新たなスケーリング則の発見</title><link>https://www.nature.com/articles/s42256-026-01351-4</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01351-4</guid>
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0900</pubDate>
