@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>TDP-43と翻訳機構の相互作用破綻がALS・FTD様の進行性病理を引き起こす</title><link>https://www.nature.com/articles/s41593-026-02516-5</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02516-5</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+<description>筋萎縮性側索硬化症（ALS）や前頭側頭型認知症（FTD）の病態に関与するタンパク質「TDP-43」に関する新たな知見が報告されました。本研究では、TDP-43とタンパク質翻訳機構との相互作用が阻害されることで、進行性のTDP-43病理および神経変性が引き起こされることが明らかになりました。この成果は、ALSやFTDの発症につながる具体的な分子メカニズムの一端を解明しています。 / 神経難病の主要原因とされるTDP-43の凝集や毒性がどのように引き起こされるのか、タンパク質翻訳機構との破綻という新たな側面から迫った重要な発見であるためです。</description></item>
 <item><title>自然環境における海馬の認知地図の特性</title><link>https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1?rss=1</link>
 <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1?rss=1</guid>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.science.org/content/article/problems-22-scientific-fields-had-solutions-hiding-plain-sight-ai-has-found-them</guid>
 <pubDate>Sat, 10 Oct 2026 00:00:00 +0900</pubDate>
 <description>物理学者が率いる研究チームが、「BootLoops」と呼ばれるAIソフトウェアを活用しました。このAIは、言語学から健康政策に至る22もの科学分野において、見落とされていた課題の解決策を発見しました。研究チームはこのソフトウェアを用いることで、わずか数週間のうちに36本もの学術論文を作成することに成功しています。 / AIが特定分野にとどまらず、文理をまたぐ多様な領域の課題を短期間で解決し論文成果に結びつけられる可能性を示しており、研究の未来を大きく変えうる事例です。</description></item>
-<item><title>マルチオミクスと実臨床データを統合したアルツハイマー病の標的同定と創薬</title><link>https://www.nature.com/articles/s41593-026-02472-0</link>
-<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02472-0</guid>
-<pubDate>Sat, 10 Oct 2026 00:00:00 +0900</pubDate>
-<description>研究チームは、ヒトの遺伝情報と実臨床の患者データを活用し、アルツハイマー病に対する創薬標的の網羅的なリストを提示しました。さらに、ヒトモデルを用いたCRISPR干渉およびゲノム編集実験により、エポキシド加水分解酵素2（epoxide hydrolase 2）が疾患の因果的な標的であることを検証しました。大規模データ解析と細胞実験を組み合わせることで、新たな治療標的の同定に成功しています。 / 実臨床データと遺伝学的知見を統合して有望な標的を絞り込み、最先端の遺伝子操作技術によって因果関係を実証した創薬アプローチとして重要です。</description></item>
 </channel></rss>

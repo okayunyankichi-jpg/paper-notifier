@@ -548,5 +548,16 @@
     "source": "bioRxiv Neuroscience",
     "kind": "プレプリント",
     "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.771988v1?rss=1"
+  },
+  {
+    "date": "2026-12-14",
+    "title_orig": "Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD",
+    "title_ja": "TDP-43と翻訳機構の相互作用破綻がALS・FTD様の進行性病理を引き起こす",
+    "summary_ja": "筋萎縮性側索硬化症（ALS）や前頭側頭型認知症（FTD）の病態に関与するタンパク質「TDP-43」に関する新たな知見が報告されました。本研究では、TDP-43とタンパク質翻訳機構との相互作用が阻害されることで、進行性のTDP-43病理および神経変性が引き起こされることが明らかになりました。この成果は、ALSやFTDの発症につながる具体的な分子メカニズムの一端を解明しています。",
+    "why_ja": "神経難病の主要原因とされるTDP-43の凝集や毒性がどのように引き起こされるのか、タンパク質翻訳機構との破綻という新たな側面から迫った重要な発見であるためです。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02516-5"
   }
 ]
