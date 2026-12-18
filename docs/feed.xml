@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>GLP-1薬の副作用なしに食欲と体重を減らす天然ペプチドの発見</title><link>https://www.nature.com/articles/d41586-026-04072-1</link>
+<guid isPermaLink="false">https://www.nature.com/articles/d41586-026-04072-1</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
+<description>ある天然由来の分子（ペプチド）を投与された肥満マウスにおいて、摂食量が減少し、体脂肪の減少が確認されました。現在広く利用されているGLP-1系薬剤では吐き気などの副作用が課題となりますが、この分子を投与されたマウスは吐き気を示すような行動を示しませんでした。副作用を抑えながら効果的に体重を減らせる新たな肥満治療の可能性が示されています。 / 世界中で需要が急拡大しているGLP-1受容体作動薬の最大のネックである消化器系副作用（吐き気）を克服する、次世代の肥満治療薬候補として極めて注目度が高いためです。</description></item>
 <item><title>AI解釈性手法を活用し、脳の言語意味表現を因果的に検証する生成フレームワーク</title><link>https://www.nature.com/articles/s41593-026-02526-3</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02526-3</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03207-8</guid>
 <pubDate>Tue, 13 Oct 2026 00:00:00 +0900</pubDate>
 <description>AIツールを用いることで、わずか一晩の睡眠データから疾患や死亡リスクに関連する生理学的パターンを検出できることが示されました。これらの特徴的な生体パターンは、従来の標準的な睡眠測定法では見落とされていたものです。睡眠中の潜在的なシグナルをAIによって解析することで、将来の健康状態を予測する新たな可能性が示されています。 / 日常的な一晩の睡眠データから、従来の検査では見逃されていた疾患や死亡リスクに関わる微細なシグナルをAIが抽出できる点に大きなインパクトがあります。</description></item>
-<item><title>出生時の呼吸開始が組織の再生能力をオフにするスイッチとなる</title><link>https://www.biorxiv.org/content/10.64898/2026.10.03.756425v1?rss=1</link>
-<guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.03.756425v1?rss=1</guid>
-<pubDate>Mon, 12 Oct 2026 00:00:00 +0900</pubDate>
-<description>哺乳類では成体になると中枢神経系を含む多くの組織で再生能力が失われますが、その移行がいつ、どのように起きるのかは未解明でした。マウスを用いた本研究では、細胞増殖や再生能の指標となるmTORシグナルが出生後数分以内に神経細胞や心筋などで急低下することを発見しました。網膜神経節細胞の解析から、この急激な低下は出生に伴う呼吸の開始と二酸化炭素の排出が主な引き金であることが示されています。なお、本知見はbioRxivに掲載されたプレプリントであり、査読前の報告です。 / 誕生直後の「呼吸の開始」という生理的な劇的変化そのものが、全身の組織再生能を遮断する引き金になっている可能性を示した極めて新規性の高い発見です。</description></item>
 </channel></rss>
