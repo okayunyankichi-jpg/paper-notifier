@@ -614,5 +614,16 @@
     "source": "Nature Neuroscience",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s41593-026-02538-z"
+  },
+  {
+    "date": "2026-12-22",
+    "title_orig": "Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling",
+    "title_ja": "膵臓がんの神経浸潤による激痛、シュワン細胞の力覚受容体PIEZO1とFGFシグナルが引き金を引く",
+    "summary_ja": "膵臓がんが神経へと浸潤する際に生じる強い痛みの新たな分子メカニズムが明らかになりました。研究チームは、がんの神経浸潤によって神経を保護・支持するシュワン細胞の機械受容チャネル「PIEZO1」が活性化され、線維芽細胞増殖因子9（FGF9）が放出されることを示しました。このFGF9が神経細胞側のFGF受容体シグナルを刺激することで疼痛シグナルが生じます。マウスモデルにおいてこの経路を遮断すると痛みが軽減されたことから、がん性疼痛を和らげる新たな治療標的として期待されます。",
+    "why_ja": "がん細胞そのものだけでなく、周囲の支持細胞（シュワン細胞）のメカノセンサーが激痛の引き金になるという意外な病態経路を解明し、難治性がん疼痛の新たな緩和手段を示した点が極めて重要です。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02532-5"
   }
 ]

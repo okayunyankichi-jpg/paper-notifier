@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>膵臓がんの神経浸潤による激痛、シュワン細胞の力覚受容体PIEZO1とFGFシグナルが引き金を引く</title><link>https://www.nature.com/articles/s41593-026-02532-5</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02532-5</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+<description>膵臓がんが神経へと浸潤する際に生じる強い痛みの新たな分子メカニズムが明らかになりました。研究チームは、がんの神経浸潤によって神経を保護・支持するシュワン細胞の機械受容チャネル「PIEZO1」が活性化され、線維芽細胞増殖因子9（FGF9）が放出されることを示しました。このFGF9が神経細胞側のFGF受容体シグナルを刺激することで疼痛シグナルが生じます。マウスモデルにおいてこの経路を遮断すると痛みが軽減されたことから、がん性疼痛を和らげる新たな治療標的として期待されます。 / がん細胞そのものだけでなく、周囲の支持細胞（シュワン細胞）のメカノセンサーが激痛の引き金になるという意外な病態経路を解明し、難治性がん疼痛の新たな緩和手段を示した点が極めて重要です。</description></item>
 <item><title>脳の個性への道のり：小児精密fMRIが明かす発達と個人差</title><link>https://www.nature.com/articles/s41593-026-02538-z</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02538-z</guid>
 <pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02490-y</guid>
 <pubDate>Fri, 16 Oct 2026 00:00:00 +0900</pubDate>
 <description>シロシビンは、特にストレスを受けた後のマウス大脳皮質において神経細胞間の新たな結合を促進・安定化させます。本研究では、皮質第5層の錐体ニューロンにおける5-HT2A受容体シグナルがこの神経可塑性効果を媒介することを明らかにしました。一方で、この受容体シグナルはマウスにおける幻覚様行動の指標には必須ではないことも示されました。 / シロシビンが持つ神経回路の可塑性促進効果と幻覚作用が神経機構レベルで分離可能であることを示しており、精神疾患治療などの創薬応用に向けて極めて重要な知見です。</description></item>
-<item><title>ヒトの大脳皮質を形づくる遺伝的変異が転移因子「Alu」の中に特定される</title><link>https://www.nature.com/articles/s41593-026-02492-w</link>
-<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02492-w</guid>
-<pubDate>Thu, 15 Oct 2026 00:00:00 +0900</pubDate>
-<description>ヒトの大脳皮質の発達に関連する遺伝的変化は、特に遺伝子制御の文脈において機能検証が困難でした。研究チームは、ヒトの皮質構造を形づくる遺伝的変異が「Alu」と呼ばれる転移因子の内部に隠れていることを明らかにしました。これらの変異はAluに本来備わっている機構を利用することで、発達中の脳における遺伝子制御ネットワークを再配線していることが示されました。 / ヒト特有の脳構造を決定づける遺伝的変異が転移因子に存在し、それが発達期の遺伝子制御を書き換えていることを実証した極めて興味深い成果です。</description></item>
 </channel></rss>
