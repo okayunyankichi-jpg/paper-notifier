@@ -625,5 +625,16 @@
     "source": "Nature Neuroscience",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s41593-026-02532-5"
+  },
+  {
+    "date": "2026-12-23",
+    "title_orig": "Schwann cells convert mechanical stress from nerve-invading cancer into pain",
+    "title_ja": "シュワン細胞は神経に浸潤するがんの機械的ストレスを痛みに変換する",
+    "summary_ja": "膵臓がん細胞が末梢神経へ侵入する際、周囲のシュワン細胞に機械的ストレスを与えることがマウスを用いた研究で明らかになりました。この物理的刺激によって機械受容チャネルPIEZO1が活性化し、シュワン細胞の転写再プログラミングが引き起こされます。その結果生じるFgf9の発現上昇が、一次感覚ニューロンへの傍分泌シグナルを介して神経の興奮性を高め、慢性疼痛の発生および維持につながることが示されました。",
+    "why_ja": "がんの組織浸潤に伴う物理的ストレスが、支持細胞であるシュワン細胞を介して痛みの神経シグナルへと変換される精緻なメカニズムを解明した点で極めて重要です。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02533-4"
   }
 ]

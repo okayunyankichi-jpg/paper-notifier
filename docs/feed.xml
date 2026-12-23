@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>シュワン細胞は神経に浸潤するがんの機械的ストレスを痛みに変換する</title><link>https://www.nature.com/articles/s41593-026-02533-4</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02533-4</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+<description>膵臓がん細胞が末梢神経へ侵入する際、周囲のシュワン細胞に機械的ストレスを与えることがマウスを用いた研究で明らかになりました。この物理的刺激によって機械受容チャネルPIEZO1が活性化し、シュワン細胞の転写再プログラミングが引き起こされます。その結果生じるFgf9の発現上昇が、一次感覚ニューロンへの傍分泌シグナルを介して神経の興奮性を高め、慢性疼痛の発生および維持につながることが示されました。 / がんの組織浸潤に伴う物理的ストレスが、支持細胞であるシュワン細胞を介して痛みの神経シグナルへと変換される精緻なメカニズムを解明した点で極めて重要です。</description></item>
 <item><title>膵臓がんの神経浸潤による激痛、シュワン細胞の力覚受容体PIEZO1とFGFシグナルが引き金を引く</title><link>https://www.nature.com/articles/s41593-026-02532-5</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02532-5</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.15.759437v1?rss=1</guid>
 <pubDate>Sat, 17 Oct 2026 00:00:00 +0900</pubDate>
 <description>本研究はプレプリント（未査読論文）ですが、運動に先行する神経信号が「行動への決定」を意味し、意識的意図と一致するのかを検証した興味深い報告です。手首の伸展機能が残存する四肢麻痺患者3名を対象に、運動皮質の活動から動きの意図を検出して先回りする仮想敵と対戦する閉ループ実験を実施しました。その結果、実際の動作が始まる250〜400ミリ秒前に運動皮質から動作開始が高精度に予測可能であることが判明しました。参加者がどれほど予測不能に行動しようと試みても、94%の試行で行動を先回りされました。 / 脳シグナルから人の自発的動作が始まる数百ミリ秒前に意図を検出し、先回りして阻止できることをヒトの閉ループBCIで実証した点が非常に刺激的です。</description></item>
-<item><title>シロシビンによる神経可塑性の促進と幻覚作用は異なる経路で生じる</title><link>https://www.nature.com/articles/s41593-026-02490-y</link>
-<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02490-y</guid>
-<pubDate>Fri, 16 Oct 2026 00:00:00 +0900</pubDate>
-<description>シロシビンは、特にストレスを受けた後のマウス大脳皮質において神経細胞間の新たな結合を促進・安定化させます。本研究では、皮質第5層の錐体ニューロンにおける5-HT2A受容体シグナルがこの神経可塑性効果を媒介することを明らかにしました。一方で、この受容体シグナルはマウスにおける幻覚様行動の指標には必須ではないことも示されました。 / シロシビンが持つ神経回路の可塑性促進効果と幻覚作用が神経機構レベルで分離可能であることを示しており、精神疾患治療などの創薬応用に向けて極めて重要な知見です。</description></item>
 </channel></rss>
