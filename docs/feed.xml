@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>ヒトの自然な空間ナビゲーションを媒介する大脳皮質機能ネットワークの解明</title><link>https://www.nature.com/articles/s41593-026-02528-1</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02528-1</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+<description>研究チームは、fMRIとエンコーディングモデルを用いて、ヒトの大脳皮質内で自然な空間ナビゲーションを媒介する11の機能領域をマッピングしました。解析の結果、これらの領域におけるチューニング（神経応答特性）は高次元であることが判明しました。さらに、そのチューニングは大脳皮質全体に広がる緩やかな勾配に沿って変化していることが示されました。 / ヒトが日常的に行う自然な空間移動において、大脳皮質がどのように高次元の情報を処理し、皮質全体の勾配として組織化しているかを明らかにした点が極めて興味深いです。</description></item>
 <item><title>シュワン細胞は神経に浸潤するがんの機械的ストレスを痛みに変換する</title><link>https://www.nature.com/articles/s41593-026-02533-4</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02533-4</guid>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02470-2</guid>
 <pubDate>Sun, 18 Oct 2026 00:00:00 +0900</pubDate>
 <description>発達中のヒト脳における遺伝子調節と変異の影響を解析する新たな人工知能フレームワーク「Seal」が開発されました。Sealは802種類に及ぶ脳細胞状態における調節変異の影響を予測し、時空間的な遺伝子調節の動態を明らかにします。さらに、神経精神疾患に関連する特定の細胞タイプや発生段階をピンポイントで特定することにも成功しました。 / AIを活用して膨大な細胞状態ごとの変異影響を高精度に予測し、神経精神疾患に関わる発生段階や標的細胞を特定できる点で極めて重要です。</description></item>
-<item><title>ヒト運動皮質からのリアルタイム解読が明かす、意識的意図と一致する行動へのコミットメント</title><link>https://www.biorxiv.org/content/10.64898/2026.10.15.759437v1?rss=1</link>
-<guid isPermaLink="false">https://www.biorxiv.org/content/10.64898/2026.10.15.759437v1?rss=1</guid>
-<pubDate>Sat, 17 Oct 2026 00:00:00 +0900</pubDate>
-<description>本研究はプレプリント（未査読論文）ですが、運動に先行する神経信号が「行動への決定」を意味し、意識的意図と一致するのかを検証した興味深い報告です。手首の伸展機能が残存する四肢麻痺患者3名を対象に、運動皮質の活動から動きの意図を検出して先回りする仮想敵と対戦する閉ループ実験を実施しました。その結果、実際の動作が始まる250〜400ミリ秒前に運動皮質から動作開始が高精度に予測可能であることが判明しました。参加者がどれほど予測不能に行動しようと試みても、94%の試行で行動を先回りされました。 / 脳シグナルから人の自発的動作が始まる数百ミリ秒前に意図を検出し、先回りして阻止できることをヒトの閉ループBCIで実証した点が非常に刺激的です。</description></item>
 </channel></rss>

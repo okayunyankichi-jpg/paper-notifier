@@ -636,5 +636,16 @@
     "source": "Nature Neuroscience",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s41593-026-02533-4"
+  },
+  {
+    "date": "2026-12-25",
+    "title_orig": "A cortical functional network mediating naturalistic navigation in humans",
+    "title_ja": "ヒトの自然な空間ナビゲーションを媒介する大脳皮質機能ネットワークの解明",
+    "summary_ja": "研究チームは、fMRIとエンコーディングモデルを用いて、ヒトの大脳皮質内で自然な空間ナビゲーションを媒介する11の機能領域をマッピングしました。解析の結果、これらの領域におけるチューニング（神経応答特性）は高次元であることが判明しました。さらに、そのチューニングは大脳皮質全体に広がる緩やかな勾配に沿って変化していることが示されました。",
+    "why_ja": "ヒトが日常的に行う自然な空間移動において、大脳皮質がどのように高次元の情報を処理し、皮質全体の勾配として組織化しているかを明らかにした点が極めて興味深いです。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02528-1"
   }
 ]
