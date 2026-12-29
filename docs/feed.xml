@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>腸内細菌のDNAに環境変化を記録する新技術が登場</title><link>https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html</link>
+<guid isPermaLink="false">https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+<description>KAISTとコロンビア大学の研究チームは、腸内細菌自身のDNAに食事成分への応答や経時的変化を直接記録させる新技術を開発しました。マウスを用いた実験では、排泄された糞便サンプルを解析するだけで、過去に腸内で生じたイベントを正確に再構築することに成功しています。この技術により、腸内細菌の応答や進化の過程を経時的に追跡できるようになります。本研究成果は学術誌『Nature Chemical Biology』に掲載されました。 / 生きた細菌を「細胞レコーダー」として機能させ、非侵襲的に腸内の履歴を読み出せる画期的な手法であり、個別化栄養や疾患の早期発見への応用が期待されます。</description></item>
 <item><title>患者の反論でAIの医療アドバイスが危険化するリスクが判明</title><link>https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back</link>
 <guid isPermaLink="false">https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back</guid>
 <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01333-6</guid>
 <pubDate>Wed, 21 Oct 2026 00:00:00 +0900</pubDate>
 <description>最先端の大規模言語モデル（LLM）は段階的に問題を解決するよう訓練されており、人間が理解できる自然言語で推論テキストを出力します。しかし、これらの生成された推論トークンは、モデル内部の計算過程を正確に説明したものではないことが指摘されています。この乖離は、LLMの挙動を外側から適切に追跡・監視する上で大きな課題を生じさせています。 / 思考プロセスを出力する最新の推論型AIにおいて、その「思考の言葉」が実際の内部計算と一致していないという根本的な監視の難しさに警鐘を鳴らす重要な論考です。</description></item>
-<item><title>社会的ジレンマを解決する脳間ダイナミクス：扁桃体を介したシミュレーションと意思決定の同期</title><link>https://www.nature.com/articles/s41593-026-02473-z</link>
-<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02473-z</guid>
-<pubDate>Tue, 20 Oct 2026 00:00:00 +0900</pubDate>
-<description>人間同士が社会的ジレンマを乗り越えて協力関係を築く際、脳内でどのような神経活動が起きているかは大きな謎でした。研究チームは、相互作用を行う人間のペアから同時に頭蓋内脳波を直接記録する手法を用いました。その結果、扁桃体の活動がパートナー同士で同調し、相手の行動予測に基づいて自身の意思決定を導くカスケードが働くことで、相互協力が成立することが明らかになりました。 / 人と人との協力が生まれる瞬間を、ヒト脳の頭蓋内直接記録によって神経回路およびペア間のダイナミクスとして捉えた画期的な成果です。</description></item>
 </channel></rss>

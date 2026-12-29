@@ -669,5 +669,16 @@
     "source": "Science News",
     "kind": "ニュース",
     "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+  },
+  {
+    "date": "2026-12-29",
+    "title_orig": "New technology enables gut bacteria to record environmental changes in their DNA",
+    "title_ja": "腸内細菌のDNAに環境変化を記録する新技術が登場",
+    "summary_ja": "KAISTとコロンビア大学の研究チームは、腸内細菌自身のDNAに食事成分への応答や経時的変化を直接記録させる新技術を開発しました。マウスを用いた実験では、排泄された糞便サンプルを解析するだけで、過去に腸内で生じたイベントを正確に再構築することに成功しています。この技術により、腸内細菌の応答や進化の過程を経時的に追跡できるようになります。本研究成果は学術誌『Nature Chemical Biology』に掲載されました。",
+    "why_ja": "生きた細菌を「細胞レコーダー」として機能させ、非侵襲的に腸内の履歴を読み出せる画期的な手法であり、個別化栄養や疾患の早期発見への応用が期待されます。",
+    "field": "生命科学",
+    "source": "Phys.org Biology",
+    "kind": "ニュース",
+    "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html"
   }
 ]
