@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>特発性自閉症における電気生理学的に定義された神経興奮性サブタイプ</title><link>https://www.nature.com/articles/s41593-026-02531-6</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02531-6</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+<description>本研究は、計算モデリング、動物実験、および特発性自閉症の男児のデータを組み合わせて、脳の興奮と抑制のバランス（E/Iバランス）を反映する脳波（EEG）の特徴を特定しました。解析の結果、神経興奮性が互いに相反する2つのサブタイプが存在することが明らかになりました。これらのサブタイプは、言語能力や認知機能、精神症状の個人差と結びついていることが示されています。 / 個人差が大きい自閉症において、脳波から客観的な神経興奮性のサブタイプを特定できることを示した重要な知見です。</description></item>
 <item><title>腸内細菌のDNAに環境変化を記録する新技術が登場</title><link>https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html</link>
 <guid isPermaLink="false">https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html</guid>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://arxiv.org/abs/2610.26927</guid>
 <pubDate>Thu, 22 Oct 2026 00:00:00 +0900</pubDate>
 <description>本研究は、中国語、英語、フランス語の話者227名の脳活動記録を解析する多言語脳デコーディングフレームワークを開発したプレプリント（未査読）の成果です。人間の言語は語彙や構文が大きく異なっていても同様の意味内容を伝達できますが、その神経基盤は未解明でした。解析の結果、大脳皮質における意味表現は言語や個人を超えて一貫した幾何学的関係を示し、共通の皮質意味幾何学が存在することが明らかになりました。さらに、この一貫性は感覚運動皮質から高次の連合皮質に向かうにつれて強まることが示されています。 / 異なる言語体系を持ちながら人間がどのように共通の意味を脳内で表現しているのかを先端のデコーディング技術で幾何学的に明らかにしており、脳とAIの言語理解の接点としても示唆に富む研究です。</description></item>
-<item><title>推論型大規模言語モデルの理解と監視可能性に向けて</title><link>https://www.nature.com/articles/s42256-026-01333-6</link>
-<guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01333-6</guid>
-<pubDate>Wed, 21 Oct 2026 00:00:00 +0900</pubDate>
-<description>最先端の大規模言語モデル（LLM）は段階的に問題を解決するよう訓練されており、人間が理解できる自然言語で推論テキストを出力します。しかし、これらの生成された推論トークンは、モデル内部の計算過程を正確に説明したものではないことが指摘されています。この乖離は、LLMの挙動を外側から適切に追跡・監視する上で大きな課題を生じさせています。 / 思考プロセスを出力する最新の推論型AIにおいて、その「思考の言葉」が実際の内部計算と一致していないという根本的な監視の難しさに警鐘を鳴らす重要な論考です。</description></item>
 </channel></rss>

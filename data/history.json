@@ -680,5 +680,16 @@
     "source": "Phys.org Biology",
     "kind": "ニュース",
     "url": "https://phys.org/news/2026-12-technology-enables-gut-bacteria-environmental.html"
+  },
+  {
+    "date": "2026-12-30",
+    "title_orig": "Electrophysiologically defined neural excitability subtypes in males with idiopathic autism",
+    "title_ja": "特発性自閉症における電気生理学的に定義された神経興奮性サブタイプ",
+    "summary_ja": "本研究は、計算モデリング、動物実験、および特発性自閉症の男児のデータを組み合わせて、脳の興奮と抑制のバランス（E/Iバランス）を反映する脳波（EEG）の特徴を特定しました。解析の結果、神経興奮性が互いに相反する2つのサブタイプが存在することが明らかになりました。これらのサブタイプは、言語能力や認知機能、精神症状の個人差と結びついていることが示されています。",
+    "why_ja": "個人差が大きい自閉症において、脳波から客観的な神経興奮性のサブタイプを特定できることを示した重要な知見です。",
+    "field": "脳神経科学",
+    "source": "Nature Neuroscience",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s41593-026-02531-6"
   }
 ]
