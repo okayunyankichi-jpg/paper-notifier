@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>生物学的知識を組み込んだ深層学習モデル「NetworkVI」による解釈可能な細胞表現型の同定</title><link>https://www.nature.com/articles/s42256-026-01346-1</link>
+<guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01346-1</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
+<description>Arnoldtらは、単細胞マルチオミクスデータを統合するために生物学的知識をアーキテクチャ内に組み込んだ深層学習モデル「NetworkVI」を発表しました。このモデルは、モデルの解釈性を保ちながら細胞の表現型解析や新たな発見を可能にします。実際に、免疫細胞の微細なサブステートや老化のシグネチャー、さらにはCRISPR摂動による影響を明らかにすることに成功しています。 / ブラックボックスになりがちな深層学習に既知の生物学的知見を直接組み込むことで、単細胞レベルでの老化や遺伝子摂動解析における解釈性と発見力を両立させた点が画期的です。</description></item>
 <item><title>特発性自閉症における電気生理学的に定義された神経興奮性サブタイプ</title><link>https://www.nature.com/articles/s41593-026-02531-6</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02531-6</guid>
 <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03371-x</guid>
 <pubDate>Fri, 23 Oct 2026 00:00:00 +0900</pubDate>
 <description>高精度なゲノム編集技術である「プライム編集（prime editing）」を用いて、ヒトの体内で直接DNAを書き換える初の応用が実施されました。今回の試みは、肝臓や神経に障害を引き起こす可能性がある遺伝性疾患の治療を目的とした臨床試験の一環です。従来のCRISPR技術よりも精密とされる手法が生体内で直接機能することを示す重要な前進となります。 / 次世代の精密ゲノム編集が生体内（in vivo）治療としてヒトへ初めて適用され、遺伝病治療の新たなマイルストーンとなるためです。</description></item>
-<item><title>多言語脳デコーディングが解き明かす言語を超えた共通の大脳皮質意味幾何学</title><link>https://arxiv.org/abs/2610.26927</link>
-<guid isPermaLink="false">https://arxiv.org/abs/2610.26927</guid>
-<pubDate>Thu, 22 Oct 2026 00:00:00 +0900</pubDate>
-<description>本研究は、中国語、英語、フランス語の話者227名の脳活動記録を解析する多言語脳デコーディングフレームワークを開発したプレプリント（未査読）の成果です。人間の言語は語彙や構文が大きく異なっていても同様の意味内容を伝達できますが、その神経基盤は未解明でした。解析の結果、大脳皮質における意味表現は言語や個人を超えて一貫した幾何学的関係を示し、共通の皮質意味幾何学が存在することが明らかになりました。さらに、この一貫性は感覚運動皮質から高次の連合皮質に向かうにつれて強まることが示されています。 / 異なる言語体系を持ちながら人間がどのように共通の意味を脳内で表現しているのかを先端のデコーディング技術で幾何学的に明らかにしており、脳とAIの言語理解の接点としても示唆に富む研究です。</description></item>
 </channel></rss>

@@ -691,5 +691,16 @@
     "source": "Nature Neuroscience",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s41593-026-02531-6"
+  },
+  {
+    "date": "2026-12-31",
+    "title_orig": "Biologically informed variational inference enables interpretable cell phenotyping and discovery",
+    "title_ja": "生物学的知識を組み込んだ深層学習モデル「NetworkVI」による解釈可能な細胞表現型の同定",
+    "summary_ja": "Arnoldtらは、単細胞マルチオミクスデータを統合するために生物学的知識をアーキテクチャ内に組み込んだ深層学習モデル「NetworkVI」を発表しました。このモデルは、モデルの解釈性を保ちながら細胞の表現型解析や新たな発見を可能にします。実際に、免疫細胞の微細なサブステートや老化のシグネチャー、さらにはCRISPR摂動による影響を明らかにすることに成功しています。",
+    "why_ja": "ブラックボックスになりがちな深層学習に既知の生物学的知見を直接組み込むことで、単細胞レベルでの老化や遺伝子摂動解析における解釈性と発見力を両立させた点が画期的です。",
+    "field": "生命科学",
+    "source": "Nature Machine Intelligence",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/s42256-026-01346-1"
   }
 ]
