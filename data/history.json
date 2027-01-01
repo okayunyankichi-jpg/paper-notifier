@@ -702,5 +702,16 @@
     "source": "Nature Machine Intelligence",
     "kind": "査読済み",
     "url": "https://www.nature.com/articles/s42256-026-01346-1"
+  },
+  {
+    "date": "2027-01-01",
+    "title_orig": "Robotic telesurgery brings surgical expertise across continents",
+    "title_ja": "大陸を越えたロボット遠隔手術がもたらす専門的外科医療の可能性",
+    "summary_ja": "米国食品医薬品局（FDA）の監督下で実施された前向き臨床試験において、米国から遠隔操作されたロボットによりアンゴラで10件の前立腺手術が行われました。これらの手術において、術中および術後に合併症は報告されませんでした。本成果は、大陸間をまたぐ遠隔手術の実現可能性を実証しています。これにより、専門的な外科治療を受けられる機会を広げられる可能性が示されました。",
+    "why_ja": "大西洋を越えた長距離でのロボット手術が合併症なく成功したことは、地理的な制約を超えて高度医療へのアクセスを拡大する大きなマイルストーンとなるためです。",
+    "field": "生命科学",
+    "source": "Nature",
+    "kind": "査読済み",
+    "url": "https://www.nature.com/articles/d41586-026-03946-8"
   }
 ]

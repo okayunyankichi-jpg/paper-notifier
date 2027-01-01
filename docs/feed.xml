@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>大陸を越えたロボット遠隔手術がもたらす専門的外科医療の可能性</title><link>https://www.nature.com/articles/d41586-026-03946-8</link>
+<guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03946-8</guid>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
+<description>米国食品医薬品局（FDA）の監督下で実施された前向き臨床試験において、米国から遠隔操作されたロボットによりアンゴラで10件の前立腺手術が行われました。これらの手術において、術中および術後に合併症は報告されませんでした。本成果は、大陸間をまたぐ遠隔手術の実現可能性を実証しています。これにより、専門的な外科治療を受けられる機会を広げられる可能性が示されました。 / 大西洋を越えた長距離でのロボット手術が合併症なく成功したことは、地理的な制約を超えて高度医療へのアクセスを拡大する大きなマイルストーンとなるためです。</description></item>
 <item><title>生物学的知識を組み込んだ深層学習モデル「NetworkVI」による解釈可能な細胞表現型の同定</title><link>https://www.nature.com/articles/s42256-026-01346-1</link>
 <guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01346-1</guid>
 <pubDate>Thu, 31 Dec 2026 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02458-y</guid>
 <pubDate>Sat, 24 Oct 2026 00:00:00 +0900</pubDate>
 <description>研究チームは、母マウスが睡眠中に子の泣き声へ選択的に反応して目覚めることを可能にする脳回路を同定しました。母親になることでドーパミンD1受容体の発現が増加し、この神経経路が強化されることが判明しました。この仕組みにより、母親は睡眠中であっても子のシグナルに適切に応答できるようになります。 / 親が睡眠中でも我が子の泣き声に敏感に気づけるという現象の背後にある、具体的な脳回路と受容体の変化を解明した点が興味深いです。</description></item>
-<item><title>CRISPRの新たな一歩：プライム編集がヒト生体内で直接DNAを改変する初の臨床応用</title><link>https://www.nature.com/articles/d41586-026-03371-x</link>
-<guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03371-x</guid>
-<pubDate>Fri, 23 Oct 2026 00:00:00 +0900</pubDate>
-<description>高精度なゲノム編集技術である「プライム編集（prime editing）」を用いて、ヒトの体内で直接DNAを書き換える初の応用が実施されました。今回の試みは、肝臓や神経に障害を引き起こす可能性がある遺伝性疾患の治療を目的とした臨床試験の一環です。従来のCRISPR技術よりも精密とされる手法が生体内で直接機能することを示す重要な前進となります。 / 次世代の精密ゲノム編集が生体内（in vivo）治療としてヒトへ初めて適用され、遺伝病治療の新たなマイルストーンとなるためです。</description></item>
 </channel></rss>
