@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>今日の1本 - 科学論文ニュース</title>
 <link>https://okayunyankichi-jpg.github.io/paper-notifier</link><description>AI・生命科学・脳神経科学・生物学</description>
+<item><title>市販のスマートウォッチとAIを用いて日常データから高血圧を検出</title><link>https://www.nature.com/articles/d41586-026-03871-w</link>
+<guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03871-w</guid>
+<pubDate>Sat, 02 Jan 2027 00:00:00 +0900</pubDate>
+<description>市販のスマートウォッチに搭載されている光学センサーと加速度センサーの信号を活用し、日常生活の中で高血圧を検出する人工知能（AI）システムが開発されました。このシステムによる高血圧の検出精度は、診察室でカフ（腕帯）を用いて測定する血圧測定と同等であることが示されました。身近なウェアラブル端末を通じて、日常使用のまま高血圧を捉えるアプローチです。 / 特別な機器や測定動作を必要とせず、普及しているスマートウォッチのセンサー情報から病院測定と同等精度で高血圧を捉えられる実用性の高さが極めて魅力的です。</description></item>
 <item><title>大陸を越えたロボット遠隔手術がもたらす専門的外科医療の可能性</title><link>https://www.nature.com/articles/d41586-026-03946-8</link>
 <guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03946-8</guid>
 <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
@@ -197,8 +201,4 @@
 <guid isPermaLink="false">https://www.nature.com/articles/s42256-026-01325-6</guid>
 <pubDate>Sun, 25 Oct 2026 00:00:00 +0900</pubDate>
 <description>研究チームは、神経系の階層構造に着想を得た情報処理アーキテクチャを持つ大規模な電子皮膚を開発しました。この皮膚は高密度のイオントロニックセンサアレイに高速読み出しおよびデータ圧縮技術を組み合わせています。これにより、ヒト型ロボットが微細な質感を感知したり、繊細な物体を器用に操作したりすることが可能になります。さらに、危険を察知するような侵害受容刺激に対しても適切に応答できるようになります。 / 生体の神経系のような階層的処理を取り入れることで、ロボットが高解像度の触覚情報や危険刺激を効率的に処理・識別できるようになる点が画期的です。</description></item>
-<item><title>子の泣き声で母親を目覚めさせる皮質-視床下部回路の同定</title><link>https://www.nature.com/articles/s41593-026-02458-y</link>
-<guid isPermaLink="false">https://www.nature.com/articles/s41593-026-02458-y</guid>
-<pubDate>Sat, 24 Oct 2026 00:00:00 +0900</pubDate>
-<description>研究チームは、母マウスが睡眠中に子の泣き声へ選択的に反応して目覚めることを可能にする脳回路を同定しました。母親になることでドーパミンD1受容体の発現が増加し、この神経経路が強化されることが判明しました。この仕組みにより、母親は睡眠中であっても子のシグナルに適切に応答できるようになります。 / 親が睡眠中でも我が子の泣き声に敏感に気づけるという現象の背後にある、具体的な脳回路と受容体の変化を解明した点が興味深いです。</description></item>
 </channel></rss>
